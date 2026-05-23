@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\1\\gits\\visual_projects\\tvp_lab1\\tvp_lab1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0C6BABC4-E493-4BC8-AE74-F1523A016C0A}|tvp_lab1\\tvp_lab1.csproj|c:\\users\\1\\gits\\visual_projects\\tvp_lab1\\tvp_lab1\\tvp_lab1\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C6BABC4-E493-4BC8-AE74-F1523A016C0A}|tvp_lab1\\tvp_lab1.csproj|solutionrelative:tvp_lab1\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C6BABC4-E493-4BC8-AE74-F1523A016C0A}|tvp_lab1\\tvp_lab1.csproj|C:\\Users\\1\\gits\\visual_projects\\tvp_lab1\\tvp_lab1\\tvp_lab1\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C6BABC4-E493-4BC8-AE74-F1523A016C0A}|tvp_lab1\\tvp_lab1.csproj|solutionrelative:tvp_lab1\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C6BABC4-E493-4BC8-AE74-F1523A016C0A}|tvp_lab1\\tvp_lab1.csproj|C:\\Users\\1\\gits\\visual_projects\\tvp_lab1\\tvp_lab1\\tvp_lab1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C6BABC4-E493-4BC8-AE74-F1523A016C0A}|tvp_lab1\\tvp_lab1.csproj|solutionrelative:tvp_lab1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C6BABC4-E493-4BC8-AE74-F1523A016C0A}|tvp_lab1\\tvp_lab1.csproj|C:\\Users\\1\\gits\\visual_projects\\tvp_lab1\\tvp_lab1\\tvp_lab1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0C6BABC4-E493-4BC8-AE74-F1523A016C0A}|tvp_lab1\\tvp_lab1.csproj|solutionrelative:tvp_lab1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C6BABC4-E493-4BC8-AE74-F1523A016C0A}|tvp_lab1\\tvp_lab1.csproj|C:\\Users\\1\\gits\\visual_projects\\tvp_lab1\\tvp_lab1\\tvp_lab1\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0C6BABC4-E493-4BC8-AE74-F1523A016C0A}|tvp_lab1\\tvp_lab1.csproj|solutionrelative:tvp_lab1\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C6BABC4-E493-4BC8-AE74-F1523A016C0A}|tvp_lab1\\tvp_lab1.csproj|C:\\Users\\1\\gits\\visual_projects\\tvp_lab1\\tvp_lab1\\tvp_lab1\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0C6BABC4-E493-4BC8-AE74-F1523A016C0A}|tvp_lab1\\tvp_lab1.csproj|solutionrelative:tvp_lab1\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\1\\gits\\visual_projects\\tvp_lab1\\tvp_lab1\\tvp_lab1\\Form1.cs",
+              "RelativeDocumentMoniker": "tvp_lab1\\Form1.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\tvp_lab1\\tvp_lab1\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\tvp_lab1\\tvp_lab1\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T06:16:11.835Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\1\\gits\\visual_projects\\tvp_lab1\\tvp_lab1\\tvp_lab1\\Form2.cs",
+              "RelativeDocumentMoniker": "tvp_lab1\\Form2.cs",
+              "ToolTip": "C:\\Users\\1\\gits\\visual_projects\\tvp_lab1\\tvp_lab1\\tvp_lab1\\Form2.cs [Design]",
+              "RelativeToolTip": "tvp_lab1\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T18:11:21.4Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\1\\gits\\visual_projects\\tvp_lab1\\tvp_lab1\\tvp_lab1\\Form3.cs",
+              "RelativeDocumentMoniker": "tvp_lab1\\Form3.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\tvp_lab1\\tvp_lab1\\Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\tvp_lab1\\tvp_lab1\\Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T18:20:33.236Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\1\\gits\\visual_projects\\tvp_lab1\\tvp_lab1\\tvp_lab1\\Form3.cs",
+              "RelativeDocumentMoniker": "tvp_lab1\\Form3.cs",
+              "ToolTip": "C:\\Users\\1\\gits\\visual_projects\\tvp_lab1\\tvp_lab1\\tvp_lab1\\Form3.cs",
+              "RelativeToolTip": "tvp_lab1\\Form3.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAB0AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-22T08:39:00.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\1\\gits\\visual_projects\\tvp_lab1\\tvp_lab1\\tvp_lab1\\Form2.cs",
+              "RelativeDocumentMoniker": "tvp_lab1\\Form2.cs",
+              "ToolTip": "C:\\Users\\1\\gits\\visual_projects\\tvp_lab1\\tvp_lab1\\tvp_lab1\\Form2.cs",
+              "RelativeToolTip": "tvp_lab1\\Form2.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-22T08:46:19.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\1\\gits\\visual_projects\\tvp_lab1\\tvp_lab1\\tvp_lab1\\Form1.cs",
+              "RelativeDocumentMoniker": "tvp_lab1\\Form1.cs",
+              "ToolTip": "C:\\Users\\1\\gits\\visual_projects\\tvp_lab1\\tvp_lab1\\tvp_lab1\\Form1.cs",
+              "RelativeToolTip": "tvp_lab1\\Form1.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAAAJIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-22T08:48:46.225Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
